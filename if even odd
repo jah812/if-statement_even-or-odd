@@ -1,0 +1,5 @@
+num1 = int(input("pick a num?: "))
+if num % 2 == 0:
+    print(num1, "is a even number")
+else:
+    print("its odd")
